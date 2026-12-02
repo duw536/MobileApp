@@ -56,9 +56,8 @@ public class StatusActivity extends AppCompatActivity {
 
         prefs = getSharedPreferences(MainActivity.PREFS_NAME, MODE_PRIVATE);
 
-        // TODO(팀장): 초기화 선택 화면이 만들어지면 여기서 그 화면으로 이동하도록 연결
         btnReset.setOnClickListener(v ->
-                Toast.makeText(this, "초기화 기능은 준비 중입니다.", Toast.LENGTH_SHORT).show());
+        ResetManager.showResetDialog(this));
     }
 
     @Override
