@@ -99,9 +99,16 @@ public class QuitCalculator {
     }
 
     /** 경과 시간을 "N일 N시간" 형식으로 만든다. */
+
     public static String formatElapsed(long elapsedMillis) {
         long days = elapsedMillis / MILLIS_PER_DAY;
         long hours = (elapsedMillis % MILLIS_PER_DAY) / MILLIS_PER_HOUR;
-        return days + "일 " + hours + "시간";
+        long minutes = (elapsedMillis % MILLIS_PER_HOUR) / (60 * 1000);
+        long seconds = (elapsedMillis % (60 * 1000)) / 1000;
+
+        return days + "일 "
+                + hours + "시간 "
+                + minutes + "분 "
+                + seconds + "초";
     }
 }

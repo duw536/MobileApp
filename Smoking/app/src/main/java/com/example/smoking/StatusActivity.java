@@ -23,7 +23,7 @@ import java.util.Locale;
  */
 public class StatusActivity extends AppCompatActivity {
 
-    private static final long REFRESH_INTERVAL_MILLIS = 60_000L; // 1분
+    private static final long REFRESH_INTERVAL_MILLIS = 1_000L; // 1초
 
     private SharedPreferences prefs;
     private QuitCalculator calculator;
